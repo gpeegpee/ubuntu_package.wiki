@@ -34,3 +34,7 @@ wget ftp://ftp.adobe.com/pub/adobe/reader/unix/9.x/9.5.5/enu/AdbeRdr9.5.5-1_i386
 sudo gdebi AdbeRdr9.5.5-1_i386linux_enu.deb
 ```
 * HWP Viewer 설치(https://www.hancom.com/cs_center/csDownload.do)
+
+## Android 개발환경 설정
+* android studio 설치
+* JDK 설치(https://linuxconfig.org/how-to-install-java-on-ubuntu-18-04-bionic-beaver-linux)
