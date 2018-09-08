@@ -8,7 +8,7 @@ sudo apt-get install playonlinux
 sudo apt-get install git gitk cmake cppcheck cppcheck-gui doxygen doxygen-gui graphviz checkinstall findbugs checkstyle
 ```
 
-## zsh
+## Zsh
 * zsh install
   * https://github.com/robbyrussell/oh-my-zsh/wiki/Themes
   * https://wayhome25.github.io/etc/2017/03/12/zsh-alias/
