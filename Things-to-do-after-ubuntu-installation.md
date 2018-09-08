@@ -13,5 +13,15 @@ sudo apt-get install zsh zsh-syntax-highlighting
 sudo apt-get install fonts-powerline
 ```
 
-## 세부설정
+## zsh 세부설정
+* 테마 설정
 > ZSH_THEME="agnoster" in .zshrc
+
+* 사용자 이름 안보이게 하기
+```sh
+prompt_context() {
+  if [[ "$USER" != "$DEFAULT_USER" || -n "$SSH_CLIENT" ]]; then
+    prompt_segment black default "%(!.%{%F{yellow}%}.)"
+  fi
+}
+```
