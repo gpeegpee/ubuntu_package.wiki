@@ -41,3 +41,6 @@ sudo gdebi AdbeRdr9.5.5-1_i386linux_enu.deb
 ## Android 개발환경 설정
 * android studio 설치
 * JDK 설치(https://linuxconfig.org/how-to-install-java-on-ubuntu-18-04-bionic-beaver-linux)
+
+## Dropbox
+* https://www.linuxbabe.com/ubuntu/install-dropbox-ubuntu-18-04
