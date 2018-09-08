@@ -7,7 +7,9 @@ sudo apt-get install vim terminator make build-essential filezilla
 ```
 * tlp, tlp-rdw
 * playonlinux
-* zsh (https://github.com/robbyrussell/oh-my-zsh/wiki/Themes)
+* zsh
+  * https://github.com/robbyrussell/oh-my-zsh/wiki/Themes
+  * https://wayhome25.github.io/etc/2017/03/12/zsh-alias/
 ```
 sudo apt-get install zsh zsh-syntax-highlighting
 sudo apt-get install fonts-powerline
