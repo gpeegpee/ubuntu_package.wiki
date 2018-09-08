@@ -27,3 +27,9 @@ prompt_context() {
   fi
 }
 ```
+* Font 설치(https://github.com/powerline/fonts)
+* PDF Viewer
+```
+wget ftp://ftp.adobe.com/pub/adobe/reader/unix/9.x/9.5.5/enu/AdbeRdr9.5.5-1_i386linux_enu.deb
+sudo gdebi AdbeRdr9.5.5-1_i386linux_enu.deb
+```
