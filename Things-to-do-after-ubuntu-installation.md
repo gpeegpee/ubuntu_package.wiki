@@ -9,6 +9,7 @@ sudo apt-get install git gitk cmake cppcheck cppcheck-gui doxygen doxygen-gui gr
 sudo apt-get install filezilla
 sudo apt-get install kazam
 sudo apt-get install htop
+sudo apt-get install clang-6.0 clang-tidy-6.0 clang-format-6.0
 ```
 
 ## Zsh
