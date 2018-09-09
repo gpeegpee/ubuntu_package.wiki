@@ -6,6 +6,8 @@ sudo apt-get install vim terminator make build-essential filezilla
 sudo apt-get install tlp tlp-rdw
 sudo apt-get install playonlinux
 sudo apt-get install git gitk cmake cppcheck cppcheck-gui doxygen doxygen-gui graphviz checkinstall findbugs checkstyle
+sudo apt-get install filezilla
+sudo apt-get install kazam
 ```
 
 ## Zsh
