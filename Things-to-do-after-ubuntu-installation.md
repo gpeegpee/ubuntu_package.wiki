@@ -8,6 +8,7 @@ sudo apt-get install playonlinux
 sudo apt-get install git gitk cmake cppcheck cppcheck-gui doxygen doxygen-gui graphviz checkinstall findbugs checkstyle
 sudo apt-get install filezilla
 sudo apt-get install kazam
+sudo apt-get install htop
 ```
 
 ## Zsh
